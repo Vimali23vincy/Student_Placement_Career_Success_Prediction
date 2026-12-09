@@ -1,5 +1,7 @@
 # 🎯 PlacifyAI – AI-Powered Placement Prediction Platform
 
+Demo Link:https://studentplacementcareersuccessprediction-0409.streamlit.app/
+
 > Predict student placement outcomes and company types using Machine Learning.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -80,6 +82,3 @@ streamlit run app.py
 
 **Pipeline includes:** Train/Test Split, GridSearchCV Hyperparameter Tuning, Cross-Validation, Feature Importance, Classification Report, Confusion Matrix.
 
-## 📝 Version
-
-**v1.0 – Phase 1**
