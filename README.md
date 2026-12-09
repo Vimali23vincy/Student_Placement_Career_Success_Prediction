@@ -1,6 +1,6 @@
 # 🎯 PlacifyAI – AI-Powered Placement Prediction Platform
 
-**Demo Link:**https://studentplacementcareersuccessprediction-0409.streamlit.app/
+Demo Link:https://studentplacementcareersuccessprediction-0409.streamlit.app/
 
 > Predict student placement outcomes and company types using Machine Learning.
 
